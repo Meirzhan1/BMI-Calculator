@@ -1,0 +1,53 @@
+body {
+    font-family: Arial;
+    background: #f1f2f6;
+    padding: 50px;
+}
+
+.box {
+    max-width: 400px;
+    margin: 0 auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.result-box {
+    padding: 20px;
+    border-radius: 8px;
+    color: #333;
+    font-size: 18px;
+    margin-top: 15px;
+}
+
+.underweight {
+    background-color: yellow;
+}
+
+.normal {
+    background-color: lightgreen;
+}
+
+.overweight {
+    background-color: orange;
+}
+
+.obese {
+    background-color: red;
+}
+
+a {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    background: #0984e3;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+a:hover {
+    background: #0652dd;
+}

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BMI Calculator</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>BMI Calculator</h2>
+        <form id="bmiForm" action="/calculate-bmi" method="POST">
+            <input type="number" name="weight" id="weight" placeholder="Weight (kg) example 50" required>
+            <input type="number" name="height" id="height" step="0.01" placeholder="Height (m) example 1.5" required>
+            <button type="submit">Calculate BMI</button>
+        </form>
+    </div>
+    <script src="/js/script.js"></script>
+</body>
+</html>
